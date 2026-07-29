@@ -1,5 +1,7 @@
 import re
 
+import utils.transport
+import utils.session
 with open('contracts/revenue_pool/src/lib.rs', 'r') as f:
     current = f.read()
 
